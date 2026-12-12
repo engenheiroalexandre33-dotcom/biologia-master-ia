@@ -1,0 +1,16 @@
+# Cloudflare Pages — configuração de publicação
+# Uso: npx wrangler pages deploy dist --project-name biologia-master-ia
+#
+# IMPORTANTE:
+# - Este ficheiro NÃO contém segredos.
+# - Chaves reais devem ficar como variáveis de ambiente / secrets no painel
+#   Cloudflare (Settings > Environment variables / Secrets), nunca no repositório.
+# - A Service Role Key do Supabase nunca deve ser usada no frontend.
+
+name = "biologia-master-ia"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "dist"
+
+# Variáveis públicas (apenas exemplos — preencher no painel, não aqui):
+# VITE_SUPABASE_URL
+# VITE_SUPABASE_ANON_KEY
